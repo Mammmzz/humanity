@@ -1,0 +1,31 @@
+server:
+  host: "0.0.0.0"
+  port: 8080
+  tick_rate: 20  # Server ticks per second
+
+database:
+  host: "localhost"
+  port: 5432
+  user: "pixelrealm"
+  password: "pixelrealm_secret"
+  name: "pixelrealm"
+  max_connections: 25
+
+redis:
+  host: "localhost"
+  port: 6379
+  password: ""
+  db: 0
+
+game:
+  world_width: 100
+  world_height: 60
+  max_players_per_world: 50
+  player_speed: 5.0
+  jump_force: 12.0
+  gravity: 30.0
+
+security:
+  max_actions_per_second: 30
+  position_tolerance: 2.0  # Max allowed position deviation
+  session_timeout: 3600    # Seconds
